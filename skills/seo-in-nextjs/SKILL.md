@@ -34,7 +34,7 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/define-seo-config.md](rules/define-seo-config.md) - defineSeoConfig
 - [rules/gen-page-metadata.md](rules/gen-page-metadata.md) - genPageMetadata
 - [rules/sitemap-xml.md](rules/sitemap-xml.md) - sitemapXml
-- [robotsTxt](https://seo-in-nextjs.dlcastillop.com/docs/reference/robots-txt)
+- [rules/robots-txt.md](rules/robots-txt.md) - robotsTxt
 - [JsonLdScript](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-script)
 - [JsonLdForArticle](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-article)
 - [JsonLdForBreadcrumb](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-breadcrumb)
