@@ -31,7 +31,7 @@ Read individual rule files for detailed explanations and code examples.
 
 ### Reference
 
-- [defineSeoConfig](https://seo-in-nextjs.dlcastillop.com/docs/reference/define-seo-config)
+- [rules/define-seo-config.md](rules/define-seo-config.md) - defineSeoConfig
 - [genPageMetadata](https://seo-in-nextjs.dlcastillop.com/docs/reference/gen-page-metadata)
 - [sitemapXml](https://seo-in-nextjs.dlcastillop.com/docs/reference/sitemap-xml)
 - [robotsTxt](https://seo-in-nextjs.dlcastillop.com/docs/reference/robots-txt)
