@@ -39,4 +39,4 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/json-ld-for-article.md](rules/json-ld-for-article.md) - JsonLdForArticle
 - [rules/json-ld-for-breadcrumb.md](rules/json-ld-for-breadcrumb.md) - JsonLdForBreadcrumb
 - [rules/json-ld-for-faq.md](rules/json-ld-for-faq.md) - JsonLdForFaq
-- [JsonLdForSoftwareApp](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-software-app)
+- [rules/json-ld-for-software-app.md](rules/json-ld-for-software-app.md) - JsonLdForSoftwareApp
