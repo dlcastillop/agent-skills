@@ -36,7 +36,7 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/sitemap-xml.md](rules/sitemap-xml.md) - sitemapXml
 - [rules/robots-txt.md](rules/robots-txt.md) - robotsTxt
 - [rules/json-ld-script.md](rules/json-ld-script.md) - JsonLdScript
-- [JsonLdForArticle](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-article)
+- [rules/json-ld-for-article.md](rules/json-ld-for-article.md) - JsonLdForArticle
 - [JsonLdForBreadcrumb](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-breadcrumb)
 - [JsonLdForFaq](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-faq)
 - [JsonLdForSoftwareApp](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-software-app)
