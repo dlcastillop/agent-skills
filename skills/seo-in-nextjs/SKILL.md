@@ -20,7 +20,7 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/generate-robots.md](rules/generate-robots.md) - Generate the robots.txt file
 - [rules/generate-llms-txt.md](rules/generate-llms-txt.md) - Generate the llms.txt file
 - [rules/add-json-ld-structured-data.md](rules/add-json-ld-structured-data.md) - Add JSON-LD structured data
-- [Add Article JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-article-json-ld-structured-data)
+- [rules/add-article-json-ld-structured-data.md](rules/add-article-json-ld-structured-data.md) - Add Article JSON-LD structured data
 - [Add Breadcrumb JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-breadcrumb-json-ld-structured-data)
 - [Add FAQ JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-faq-json-ld-structured-data)
 - [Add Software App JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-software-app-json-ld-structured-data)
