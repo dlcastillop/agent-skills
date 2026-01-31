@@ -19,7 +19,7 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/generate-sitemap.md](rules/generate-sitemap.md) - Generate the sitemap.xml file
 - [rules/generate-robots.md](rules/generate-robots.md) - Generate the robots.txt file
 - [rules/generate-llms-txt.md](rules/generate-llms-txt.md) - Generate the llms.txt file
-- [Add JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-json-ld-structured-data)
+- [rules/add-json-ld-structured-data.md](rules/add-json-ld-structured-data.md) - Add JSON-LD structured data
 - [Add Article JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-article-json-ld-structured-data)
 - [Add Breadcrumb JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-breadcrumb-json-ld-structured-data)
 - [Add FAQ JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-faq-json-ld-structured-data)
