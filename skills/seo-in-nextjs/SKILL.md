@@ -37,6 +37,6 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/robots-txt.md](rules/robots-txt.md) - robotsTxt
 - [rules/json-ld-script.md](rules/json-ld-script.md) - JsonLdScript
 - [rules/json-ld-for-article.md](rules/json-ld-for-article.md) - JsonLdForArticle
-- [JsonLdForBreadcrumb](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-breadcrumb)
+- [rules/json-ld-for-breadcrumb.md](rules/json-ld-for-breadcrumb.md) - JsonLdForBreadcrumb
 - [JsonLdForFaq](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-faq)
 - [JsonLdForSoftwareApp](https://seo-in-nextjs.dlcastillop.com/docs/reference/json-ld-for-software-app)
