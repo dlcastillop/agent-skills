@@ -27,7 +27,7 @@ Read individual rule files for detailed explanations and code examples.
 
 ### Tooling
 
-- [SEO Check Tool](https://seo-in-nextjs.dlcastillop.com/docs/tooling/seo-check)
+- [rules/seo-check.md](rules/seo-check.md) - SEO Check Tool
 
 ### Reference
 
