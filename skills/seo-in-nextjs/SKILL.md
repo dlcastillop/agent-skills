@@ -16,7 +16,7 @@ Read individual rule files for detailed explanations and code examples.
 ### Guides
 
 - [rules/generate-metadata.md](rules/generate-metadata.md) - Generate the metadata
-- [Generate the sitemap.xml file](https://seo-in-nextjs.dlcastillop.com/docs/guides/generate-sitemap)
+- [rules/generate-sitemap.md](rules/generate-sitemap.md) - Generate the sitemap.xml file
 - [Generate the robots.txt file](https://seo-in-nextjs.dlcastillop.com/docs/guides/generate-robots)
 - [Generate the llms.txt file](https://seo-in-nextjs.dlcastillop.com/docs/guides/generate-llms-txt)
 - [Add JSON-LD structured data](https://seo-in-nextjs.dlcastillop.com/docs/guides/add-json-ld-structured-data)
