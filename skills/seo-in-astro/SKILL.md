@@ -32,3 +32,4 @@ Read individual rule files for detailed explanations and code examples.
 ### Reference
 
 - [rules/configuration.md](rules/configuration.md) - Configuration Reference
+- [rules/types.md](rules/types.md) - Types Reference
