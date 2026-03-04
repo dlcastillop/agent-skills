@@ -37,3 +37,4 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/layout-for-article.md](rules/layout-for-article.md) - LayoutForArticle Reference
 - [rules/layout-for-breadcrumb.md](rules/layout-for-breadcrumb.md) - LayoutForBreadcrumb Reference
 - [rules/layout-for-faq.md](rules/layout-for-faq.md) - LayoutForFaq Reference
+- [rules/layout-for-software-app.md](rules/layout-for-software-app.md) - LayoutForSoftwareApp Reference
