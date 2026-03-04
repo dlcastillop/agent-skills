@@ -34,3 +34,4 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/configuration.md](rules/configuration.md) - Configuration Reference
 - [rules/types.md](rules/types.md) - Types Reference
 - [rules/layout.md](rules/layout.md) - Layout Reference
+- [rules/layout-for-article.md](rules/layout-for-article.md) - LayoutForArticle Reference
