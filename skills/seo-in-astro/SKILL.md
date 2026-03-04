@@ -28,3 +28,7 @@ Read individual rule files for detailed explanations and code examples.
 ### Tooling
 
 - [rules/seo-check.md](rules/seo-check.md) - SEO Check Tool
+
+### Reference
+
+- [rules/configuration.md](rules/configuration.md) - Configuration Reference
