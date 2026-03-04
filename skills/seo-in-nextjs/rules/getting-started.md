@@ -17,9 +17,9 @@ Note: This library requires a paid license. [Learn more about pricing](https://s
 
 ## Installation
 
-1. Download the library `.tgz` file from [Patreon](https://www.patreon.com/posts/seo-in-next-js-146603437) if you purchased SEO in Next.js, or from [this link](https://www.patreon.com/posts/seo-bundle-146604445) if you purchased SEO Bundle.
+1. Download the library `.tgz` file from [Ko-fi](https://ko-fi.com/s/5f7e204635) if you purchased SEO in Next.js, or from [this link](https://ko-fi.com/s/816f3ed7c5) if you purchased SEO Bundle.
 
-   Note: If you purchased SEO in Next.js or SEO Bundle through Lemon Squeezy, youcan download it there instead of on Patreon.
+   Note: If you purchased SEO in Next.js or the SEO Bundle through other platforms, you can download it there instead of on Ko-fi.
 
 2. Place the `.tgz` file in the root of your project and add it to your `package.json`:
 
