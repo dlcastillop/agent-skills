@@ -1,0 +1,6 @@
+---
+name: seo-in-astro
+description: Complete SEO setup for Astro applications. Use when the user wants to implement or improve SEO in a Astro app, including page metadata, sitemap.xml, llms.txt, robots.txt, and JSON-LD structured data generation, or SEO auditing. Trigger for queries about Astro SEO optimization, search engine visibility, metadata management, or when the user mentions wanting better SEO for their Astro application.
+metadata:
+  version: "1.0.0"
+---
