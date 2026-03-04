@@ -16,3 +16,4 @@ Read individual rule files for detailed explanations and code examples.
 ### Guides
 
 - [rules/generate-metadata.md](rules/generate-metadata.md) - Generate the metadata
+- [rules/generate-sitemap.md](rules/generate-sitemap.md) - Generate the sitemap.xml file
