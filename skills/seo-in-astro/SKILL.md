@@ -4,3 +4,11 @@ description: Complete SEO setup for Astro applications. Use when the user wants 
 metadata:
   version: "1.0.0"
 ---
+
+## How to use
+
+Read individual rule files for detailed explanations and code examples.
+
+### Overview
+
+- [rules/getting-started.md](rules/getting-started.md) - Getting Started
