@@ -21,3 +21,4 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/generate-llms-txt.md](rules/generate-llms-txt.md) - Generate the llms.txt file
 - [rules/add-json-ld-structured-data.md](rules/add-json-ld-structured-data.md) - Add JSON-LD structured data
 - [rules/add-article-json-ld-structured-data.md](rules/add-article-json-ld-structured-data.md) - Add Article JSON-LD structured data
+- [rules/add-breadcrumb-json-ld-structured-data.md](rules/add-breadcrumb-json-ld-structured-data.md) - Add Breadcrumb JSON-LD structured data
