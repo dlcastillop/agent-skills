@@ -12,3 +12,7 @@ Read individual rule files for detailed explanations and code examples.
 ### Overview
 
 - [rules/getting-started.md](rules/getting-started.md) - Getting Started
+
+### Guides
+
+- [rules/generate-metadata.md](rules/generate-metadata.md) - Generate the metadata
