@@ -19,3 +19,4 @@ Read individual rule files for detailed explanations and code examples.
 - [rules/generate-sitemap.md](rules/generate-sitemap.md) - Generate the sitemap.xml file
 - [rules/generate-robots.md](rules/generate-robots.md) - Generate the robots.txt file
 - [rules/generate-llms-txt.md](rules/generate-llms-txt.md) - Generate the llms.txt file
+- [rules/add-json-ld-structured-data.md](rules/add-json-ld-structured-data.md) - Add JSON-LD structured data
